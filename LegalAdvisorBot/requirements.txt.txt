@@ -1,5 +1,0 @@
-streamlit
-gtts
-speechrecognition
-groq==0.11.0 
-
